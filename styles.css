@@ -1,0 +1,5 @@
+/* Optional styling for your plugin's settings */
+.email-processor-settings .setting-item {
+    border-top: none;
+    padding: 0.75em 0;
+}

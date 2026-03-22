@@ -1,0 +1,7 @@
+{
+  "sourceFolder": "_eml_inbox",
+  "targetFolder": "Email_notes",
+  "autoProcess": true,
+  "processingScope": "anywhere",
+  "recursiveProcessing": true
+}

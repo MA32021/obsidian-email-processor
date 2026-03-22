@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-email-processor",
+  "name": "Email Processor",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Processes .eml files into markdown notes with attachments.",
+  "author": "Your Name",
+  "authorUrl": "",
+  "isDesktopOnly": true
+}
